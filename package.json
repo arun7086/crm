@@ -1,0 +1,22 @@
+{
+  "name": "renewfy-calling-crm",
+  "version": "1.1.0",
+  "description": "Calling team CRM with cloud PostgreSQL database, Kommuno IVR integration, auto follow-ups and Android app",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "move-to-cloud": "node scripts/move-to-cloud.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.7.0",
+    "compression": "^1.7.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.23.1"
+  }
+}

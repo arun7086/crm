@@ -1,0 +1,13 @@
+{
+  "server": {
+    "allowNavigation": [
+      "*"
+    ]
+  },
+  "appId": "com.renewfy.crm",
+  "appName": "Renewfy CRM",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}

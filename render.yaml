@@ -1,0 +1,14 @@
+# One-click deploy on Render.com.
+# Your data lives in your cloud PostgreSQL database (Neon), so no disk is needed here.
+# After "Apply", paste your Neon link into the DATABASE_URL box that Render asks for.
+services:
+  - type: web
+    name: renewfy-crm
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: ADMIN_PASSWORD
+        generateValue: true
